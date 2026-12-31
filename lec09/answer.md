@@ -61,7 +61,7 @@
 <!-- Complete any one level. -->
 
 - Level — Implementation
-- Hypothesis (Implementation and Advanced) — The issue is in the search stage. The model searches with English words, but the materials are mostly in Japanese, so the needed pages don't reach the top 5 results. Searching with Japanese keywords should bring them back.
+- Hypothesis (Implementation) — The issue is in the search stage. The model searches with English words, but the materials are mostly in Japanese, so the needed pages don't reach the top 5 results. Searching with Japanese keywords should bring them back.
   - Evidence: I found the missing pages in the index and compared their keyword-search rank using the model's words and using Japanese words: Question 6, 168 → 1; Question 7, 42 → 1; Question 10, 11 → 1; Question 11, 636 → 1; Question 15, 36 → 2. I chose the Japanese words after reading the pages, so this is the best case.
 - Results (Advanced — include times or token counts before and after) — The hypothesis was partly supported. The search found Lecture 7 pages more often for Question 6, but only 1 of 3 answers was fully correct. The model often mixed languages, for example `Lecture 7 AWS clean up resources 削除 終了`, and the English words still matched the bilingual Student Guide. I would not adopt this change yet. Next, I would tell the model to use only Japanese keywords.
 - Observations and questions
